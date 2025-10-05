@@ -1,0 +1,38 @@
+ZENZ — Terms & Liability Disclaimer
+Last updated: October 5, 2025
+
+1. Overview
+ZENZ is a third‑party Discord bot created and maintained by sbgbfnnnnn (the “Developer”). The bot performs automated moderation and utility actions in servers at the request of authorized users. By inviting or using ZENZ, you acknowledge and accept these terms.
+
+2. No Guarantee of Correctness or Reliability
+ZENZ is provided “as‑is” and without warranties of any kind. While the Developer strives for correct operation, the bot may behave unexpectedly, fail to act, act incorrectly, or be affected by Discord API changes, third‑party libraries, misconfiguration, or rate limits. The Developer does not guarantee uptime, correct enforcement of actions, or that actions will always be reversible.
+
+3. Actions Performed at User Direction
+All moderation and administrative actions performed by ZENZ are initiated in response to commands or configured automations from server administrators or authorized users. By issuing commands or enabling automations you accept responsibility for those actions. The Developer is not responsible for consequences that result from commands you or others in your server run.
+
+4. Limitation of Liability
+To the fullest extent permitted by applicable law, the Developer, contributors, and any affiliates shall not be liable for any direct, indirect, incidental, special, consequential, or punitive damages, loss of profits, loss of data, or other losses arising from or related to your use of ZENZ, including but not limited to: incorrect moderation actions, data loss, account restrictions, or server disruption.
+
+5. Data, Logging & Privacy
+ZENZ may log minimal operational information (e.g., command usage, moderation actions, timestamps) to provide functionality and for debugging. The bot does not collect sensitive personal data intentionally. If you require deletion of logs for your server, contact sbgbfnnnnn.
+
+6. Permissions & Recommended Setup
+Only grant ZENZ the permissions it needs. Avoid giving it overly broad permissions unless required. The Developer recommends:
+
+A dedicated moderation role for the bot (least privilege).
+
+Audit log monitoring and a trusted admin team to review bot actions.
+
+Testing new automations in a controlled channel before enabling globally.
+
+7. Dispute Resolution & Support
+If you believe the bot acted incorrectly, or you require assistance, open a support ticket in Support Server
+ or DM sbgbfnnnnn. The Developer will make reasonable efforts to investigate and, where feasible, correct issues. The Developer is not obligated to reverse actions performed by the bot but will help where practical.
+
+8. Changes & Updates
+The Developer may update or change the bot and these terms (including disclaimers) at any time. Continued use after changes constitutes acceptance.
+
+9. Acceptance
+By installing, inviting, or using ZENZ you accept this disclaimer and the risk that actions taken by the bot may not be reliable or reversible. If you do not accept this, do not invite or enable the bot’s automated features.
+
+Contact / Support: sbgbfnnnnn • Support: https://discord.gg/HTTymTtSGN
